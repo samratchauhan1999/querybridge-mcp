@@ -1,0 +1,33 @@
+MCP DATABASE PROJECT - DATASET DOWNLOAD REPORT
+====================================================
+Project folder: /Users/samratchauhan/Projects/QueryBridge MCP/MCP_Database_Project
+
+SUCCESS: ecommerce_olist
+  Source: https://www.kaggle.com/api/v1/datasets/download/olistbr/brazilian-ecommerce
+  Detail: Downloaded ZIP (44,717,580 bytes) and extracted 9 CSV files.
+
+SUCCESS: hr_analytics
+  Source: https://www.kaggle.com/api/v1/datasets/download/pavansubhasht/ibm-hr-analytics-attrition-dataset
+  Detail: Downloaded ZIP (51,314 bytes) and extracted 1 CSV file (WA_Fn-UseC_-HR-Employee-Attrition.csv).
+
+SUCCESS: financial_transactions
+  Source: https://www.kaggle.com/api/v1/datasets/download/ealaxi/paysim1
+  Detail: Downloaded ZIP (186,385,561 bytes) and extracted 1 CSV file (PS_20174392719_1491204439457_log.csv, 493,534,783 bytes).
+
+SUCCESS: customer_support
+  Source: https://www.kaggle.com/api/v1/datasets/download/tobiasbueck/multilingual-customer-support-tickets
+  Detail: Downloaded ZIP (16,861,699 bytes) and extracted 5 CSV files.
+
+SUCCESS: adventureworks/AdventureWorks2022.bak
+  Source: https://github.com/Microsoft/sql-server-samples/releases/download/adventureworks/AdventureWorks2022.bak
+  Detail: Downloaded 209,838,080 bytes (TAPE backup header verified).
+
+SUCCESS: nyc_taxi/yellow_tripdata_2025-01.parquet
+  Source: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-01.parquet
+  Detail: Downloaded 59,158,238 bytes (PAR1 Parquet header/footer verified).
+
+SUCCESS: nyc_taxi/taxi_zone_lookup.csv
+  Source: https://d37ci6vzurychx.cloudfront.net/misc/taxi_zone_lookup.csv
+  Detail: Downloaded 12,331 bytes.
+
+Summary: 7 / 7 items succeeded (19 files, 950,206,876 bytes / 906.19 MiB total).

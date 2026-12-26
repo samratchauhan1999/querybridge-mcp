@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "querybridge-client"
+version = "0.2.0"
+description = "Thin zero-DB-credential STDIO-to-HTTP relay for QueryBridge MCP."
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=1.25.0,<2.0.0",
+]
+
+[project.scripts]
+querybridge-client = "querybridge_client.relay:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

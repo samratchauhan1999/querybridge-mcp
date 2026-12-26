@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  querybridge-phase1:
+    name: Phase 1 Unit & SQL Security Tests
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: querybridge
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[dev]"
+      - run: pytest -v -m "not integration"
+
+  querybridge-phase2:
+    name: Phase 2 Unit & Frontend Syntax Checks
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: querybridge-app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: pip install -e ".[dev]"
+      - run: pytest -v -m "not integration"
+      - run: node --check static/app.js && node --check static/snow.js

@@ -1,0 +1,4049 @@
+{
+  "generated_at": "2026-12-25T18:39:19.730911+00:00",
+  "datasets_root": "/Users/samratchauhan/Projects/QueryBridge MCP/MCP_Database_Project/datasets",
+  "files": [
+    {
+      "dataset_name": "adventureworks",
+      "filename": "AdventureWorks2022.bak",
+      "relative_path": "datasets/adventureworks/AdventureWorks2022.bak",
+      "file_format": "bak",
+      "size_bytes": 209838080,
+      "size_mib": 200.1172,
+      "modified_at": "2026-12-25T18:15:31.116899+00:00",
+      "sha256": "d17567adb1521f972e1dc183a7216cea869c4580b5d75632425bcadbaf82ce5e",
+      "source_name": "Microsoft sql-server-samples (AdventureWorks2022)",
+      "source_version": "2022",
+      "refresh_strategy": "versioned_backup_migration",
+      "row_count": null,
+      "column_count": null,
+      "exact_duplicate_rows": null,
+      "columns": [],
+      "notes": "SQL Server binary backup (header=b'TAPE'). Must be restored in Microsoft SQL Server before schema/row profiling."
+    },
+    {
+      "dataset_name": "customer_support",
+      "filename": "aa_dataset-tickets-multi-lang-5-2-50-version.csv",
+      "relative_path": "datasets/customer_support/aa_dataset-tickets-multi-lang-5-2-50-version.csv",
+      "file_format": "csv",
+      "size_bytes": 25996354,
+      "size_mib": 24.7921,
+      "modified_at": "2026-12-25T18:15:57.947840+00:00",
+      "sha256": "f187c090e59581c2bbf3aa1377c8db4dd647464ecf2ae51bf8966e42e0ed6bc0",
+      "source_name": "Kaggle (tobiasbueck/multilingual-customer-support-tickets)",
+      "source_version": "v5_5_2_50",
+      "refresh_strategy": "separate_versioned_snapshots",
+      "row_count": 28587,
+      "column_count": 16,
+      "exact_duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "subject",
+          "inferred_type": "VARCHAR",
+          "null_count": 3838,
+          "null_pct": 13.4257,
+          "empty_string_count": 0,
+          "distinct_count": 24749,
+          "min": null,
+          "max": null,
+          "min_length": 3,
+          "max_length": 675,
+          "sample_values": [
+            "Account Disruption",
+            "Feature Query",
+            "Proposal for Upgrades to Big Data Analytics Systems"
+          ]
+        },
+        {
+          "name": "body",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 28587,
+          "min": null,
+          "max": null,
+          "min_length": 6,
+          "max_length": 1469,
+          "sample_values": [
+            "Sehr geehrtes Support-Team,\\n\\nich m\u00f6chte Sie auf einen Ausfall der Funktionen unserer SaaS-Plattform aufmerksam mach...",
+            "Dear Customer Support Team,\\n\\nI hope this message reaches you well. I am writing to request detailed information abo...",
+            "Dear Customer Support Team,\\n\\nI hope this message reaches you in good health. I am writing to request detailed infor..."
+          ]
+        },
+        {
+          "name": "answer",
+          "inferred_type": "VARCHAR",
+          "null_count": 7,
+          "null_pct": 0.0245,
+          "empty_string_count": 0,
+          "distinct_count": 28580,
+          "min": null,
+          "max": null,
+          "min_length": 4,
+          "max_length": 1006,
+          "sample_values": [
+            "Thank you for your inquiry. Our product supports integration with major CRM, email marketing, and analytics platforms...",
+            "Thanks for providing detailed information about the issue with the Cloud SaaS platform. We apologize for the inconven...",
+            "Thank you for your interest in our financial products. We offer a diverse selection of investment and savings solutio..."
+          ]
+        },
+        {
+          "name": "type",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 4,
+          "min": "Change",
+          "max": "Request",
+          "min_length": 6,
+          "max_length": 8,
+          "sample_values": [
+            "Incident",
+            "Request",
+            "Problem"
+          ]
+        },
+        {
+          "name": "queue",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 10,
+          "min": "Billing and Payments",
+          "max": "Technical Support",
+          "min_length": 10,
+          "max_length": 31,
+          "sample_values": [
+            "Billing and Payments",
+            "Sales and Pre-Sales",
+            "IT Support"
+          ]
+        },
+        {
+          "name": "priority",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 3,
+          "min": "high",
+          "max": "medium",
+          "min_length": 3,
+          "max_length": 6,
+          "sample_values": [
+            "high",
+            "medium",
+            "low"
+          ]
+        },
+        {
+          "name": "language",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 2,
+          "min": "de",
+          "max": "en",
+          "min_length": 2,
+          "max_length": 2,
+          "sample_values": [
+            "de",
+            "en"
+          ]
+        },
+        {
+          "name": "version",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 3,
+          "min": "51",
+          "max": "400",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "51"
+          ]
+        },
+        {
+          "name": "tag_1",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 116,
+          "min": null,
+          "max": null,
+          "min_length": 2,
+          "max_length": 79,
+          "sample_values": [
+            "Account",
+            "Feature",
+            "Network"
+          ]
+        },
+        {
+          "name": "tag_2",
+          "inferred_type": "VARCHAR",
+          "null_count": 13,
+          "null_pct": 0.0455,
+          "empty_string_count": 0,
+          "distinct_count": 256,
+          "min": "AI",
+          "max": "Workflow",
+          "min_length": 2,
+          "max_length": 24,
+          "sample_values": [
+            "Feature",
+            "Payment",
+            "Performance"
+          ]
+        },
+        {
+          "name": "tag_3",
+          "inferred_type": "VARCHAR",
+          "null_count": 136,
+          "null_pct": 0.4757,
+          "empty_string_count": 0,
+          "distinct_count": 392,
+          "min": "API",
+          "max": "macOS",
+          "min_length": 2,
+          "max_length": 25,
+          "sample_values": [
+            "Account",
+            "Documentation",
+            "Performance"
+          ]
+        },
+        {
+          "name": "tag_4",
+          "inferred_type": "VARCHAR",
+          "null_count": 3058,
+          "null_pct": 10.6972,
+          "empty_string_count": 0,
+          "distinct_count": 554,
+          "min": "AI",
+          "max": "Zapier",
+          "min_length": 2,
+          "max_length": 25,
+          "sample_values": [
+            "IT",
+            "Documentation",
+            "Bug"
+          ]
+        },
+        {
+          "name": "tag_5",
+          "inferred_type": "VARCHAR",
+          "null_count": 14042,
+          "null_pct": 49.1202,
+          "empty_string_count": 0,
+          "distinct_count": 602,
+          "min": "API",
+          "max": "Workflow",
+          "min_length": 2,
+          "max_length": 24,
+          "sample_values": [
+            "IT",
+            "Performance",
+            "Network"
+          ]
+        },
+        {
+          "name": "tag_6",
+          "inferred_type": "VARCHAR",
+          "null_count": 22713,
+          "null_pct": 79.4522,
+          "empty_string_count": 0,
+          "distinct_count": 575,
+          "min": "API",
+          "max": "Workflow",
+          "min_length": 2,
+          "max_length": 25,
+          "sample_values": [
+            "IT",
+            "Performance",
+            "Data Privacy"
+          ]
+        },
+        {
+          "name": "tag_7",
+          "inferred_type": "VARCHAR",
+          "null_count": 26547,
+          "null_pct": 92.8639,
+          "empty_string_count": 0,
+          "distinct_count": 427,
+          "min": "API",
+          "max": "Zapier",
+          "min_length": 2,
+          "max_length": 27,
+          "sample_values": [
+            "Tech Support",
+            "Hardware",
+            "Availability"
+          ]
+        },
+        {
+          "name": "tag_8",
+          "inferred_type": "VARCHAR",
+          "null_count": 28022,
+          "null_pct": 98.0236,
+          "empty_string_count": 0,
+          "distinct_count": 224,
+          "min": "Access Control",
+          "max": "Workflow",
+          "min_length": 2,
+          "max_length": 23,
+          "sample_values": [
+            "IT",
+            "Data Synchronization",
+            "Documentation"
+          ]
+        }
+      ]
+    },
+    {
+      "dataset_name": "customer_support",
+      "filename": "dataset-tickets-german_normalized.csv",
+      "relative_path": "datasets/customer_support/dataset-tickets-german_normalized.csv",
+      "file_format": "csv",
+      "size_bytes": 1251346,
+      "size_mib": 1.1934,
+      "modified_at": "2026-12-25T18:15:57.949618+00:00",
+      "sha256": "80b63df950c0b831971381b9c6ee064633f49095654c0fd8cb8818390cbc2ee8",
+      "source_name": "Kaggle (tobiasbueck/multilingual-customer-support-tickets)",
+      "source_version": "german_norm",
+      "refresh_strategy": "separate_versioned_snapshots",
+      "row_count": 2125,
+      "column_count": 5,
+      "exact_duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "subject",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 2125,
+          "min": null,
+          "max": null,
+          "min_length": 6,
+          "max_length": 141,
+          "sample_values": [
+            "Gemeldetes Problem mit der Udemy-Integration und SSO-Einrichtung heute",
+            "Kritischer Fehler aufgetreten",
+            "Kritischer Fehler"
+          ]
+        },
+        {
+          "name": "body",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 2125,
+          "min": null,
+          "max": null,
+          "min_length": 92,
+          "max_length": 827,
+          "sample_values": [
+            "Sehr geehrtes Support-Team, ich m\u00f6chte ein ernstes Problem mit dem AI-basierten Planungstool von StratoWorks, das in ...",
+            "Liebes Support-Team,\\n\\nich m\u00f6chte wiederkehrende, sporadische Fehler im GitLab CI/CD-Prozess melden, die die Integra...",
+            "Liebes Support-Team, ich ben\u00f6tige Unterst\u00fctzung bei der \u00dcberarbeitung der HIPAA-Compliance-Dokumente im MediSecure He..."
+          ]
+        },
+        {
+          "name": "queue",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 10,
+          "min": "Account & Billing Management",
+          "max": "User Experience & Design Feedback",
+          "min_length": 18,
+          "max_length": 33,
+          "sample_values": [
+            "User Experience & Design Feedback",
+            "Security Operations",
+            "Network Infrastructure"
+          ]
+        },
+        {
+          "name": "priority",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 3,
+          "min": "high",
+          "max": "medium",
+          "min_length": 3,
+          "max_length": 6,
+          "sample_values": [
+            "high",
+            "medium",
+            "low"
+          ]
+        },
+        {
+          "name": "language",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 1,
+          "min": "de",
+          "max": "de",
+          "min_length": 2,
+          "max_length": 2,
+          "sample_values": [
+            "de"
+          ]
+        }
+      ]
+    },
+    {
+      "dataset_name": "customer_support",
+      "filename": "dataset-tickets-german_normalized_50_5_2.csv",
+      "relative_path": "datasets/customer_support/dataset-tickets-german_normalized_50_5_2.csv",
+      "file_format": "csv",
+      "size_bytes": 8327422,
+      "size_mib": 7.9416,
+      "modified_at": "2026-12-25T18:15:57.960232+00:00",
+      "sha256": "22580337aed864d8c0485f16a7fe683d48d8adfc3af0cd1a6fe1e240f728735f",
+      "source_name": "Kaggle (tobiasbueck/multilingual-customer-support-tickets)",
+      "source_version": "german_norm_50_5_2",
+      "refresh_strategy": "separate_versioned_snapshots",
+      "row_count": 13178,
+      "column_count": 5,
+      "exact_duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "subject",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 13178,
+          "min": null,
+          "max": null,
+          "min_length": 10,
+          "max_length": 163,
+          "sample_values": [
+            "Betreff: Artikelaustausch",
+            "Problem mit KI-Alarmbenachrichtigungen",
+            "Dringend: Schwerwiegender Serviceausfall gemeldet"
+          ]
+        },
+        {
+          "name": "body",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 13178,
+          "min": null,
+          "max": null,
+          "min_length": 39,
+          "max_length": 1127,
+          "sample_values": [
+            "Sehr geehrtes Support-Team,\\n\\nWir melden eine kritische Serviceunterbrechung, die derzeit die Elevate360-Plattform b...",
+            "Guten Morgen, Support-Team. Unser Team st\u00f6\u00dft auf zeitweise auftretende Datenungenauigkeiten, die die korrekte Journey...",
+            "Support-Team,\\n\\nwir haben ein kritisches Problem mit der Microsoft Teams 1.4.00.4167 Integration des Recruitment-Por..."
+          ]
+        },
+        {
+          "name": "queue",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 42,
+          "min": "Arts & Entertainment/Movies",
+          "max": "Travel & Transportation/Land Travel",
+          "min_length": 4,
+          "max_length": 38,
+          "sample_values": [
+            "Business & Industrial/Manufacturing",
+            "Beauty & Fitness/Cosmetics",
+            "Shopping/E-commerce"
+          ]
+        },
+        {
+          "name": "priority",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 5,
+          "min": "critical",
+          "max": "very_low",
+          "min_length": 3,
+          "max_length": 8,
+          "sample_values": [
+            "medium",
+            "low",
+            "very_low"
+          ]
+        },
+        {
+          "name": "language",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 1,
+          "min": "de",
+          "max": "de",
+          "min_length": 2,
+          "max_length": 2,
+          "sample_values": [
+            "de"
+          ]
+        }
+      ]
+    },
+    {
+      "dataset_name": "customer_support",
+      "filename": "dataset-tickets-multi-lang-4-20k.csv",
+      "relative_path": "datasets/customer_support/dataset-tickets-multi-lang-4-20k.csv",
+      "file_format": "csv",
+      "size_bytes": 18799808,
+      "size_mib": 17.9289,
+      "modified_at": "2026-12-25T18:15:57.983976+00:00",
+      "sha256": "9be3bf810584fe01e8e83383e83dfd33f4c3910938ecad03ef151da79d8f0635",
+      "source_name": "Kaggle (tobiasbueck/multilingual-customer-support-tickets)",
+      "source_version": "v4_20k",
+      "refresh_strategy": "separate_versioned_snapshots",
+      "row_count": 20000,
+      "column_count": 15,
+      "exact_duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "subject",
+          "inferred_type": "VARCHAR",
+          "null_count": 1461,
+          "null_pct": 7.305,
+          "empty_string_count": 0,
+          "distinct_count": 18539,
+          "min": null,
+          "max": null,
+          "min_length": 3,
+          "max_length": 412,
+          "sample_values": [
+            "Customer Support Inquiry",
+            "Krankenhaus-Dienstleistung-Problem",
+            "Ratung f\u00fcr Sicherung medizinischer Daten in HubSpot CRM PostgreSQL-Umgebungen"
+          ]
+        },
+        {
+          "name": "body",
+          "inferred_type": "VARCHAR",
+          "null_count": 2,
+          "null_pct": 0.01,
+          "empty_string_count": 0,
+          "distinct_count": 19998,
+          "min": null,
+          "max": null,
+          "min_length": 4,
+          "max_length": 2259,
+          "sample_values": [
+            "I am contacting you to request information on data analytics tools that can be utilized with the Eclipse IDE for enha...",
+            "The latest data analysis reports are inconsistent. Potential causes might be input errors due to recent software upda...",
+            "Breach in data identified"
+          ]
+        },
+        {
+          "name": "answer",
+          "inferred_type": "VARCHAR",
+          "null_count": 4,
+          "null_pct": 0.02,
+          "empty_string_count": 0,
+          "distinct_count": 19996,
+          "min": null,
+          "max": null,
+          "min_length": 4,
+          "max_length": 1779,
+          "sample_values": [
+            "We offer a variety of digital strategies and services to boost brand growth, including social media management and ma...",
+            "I will look into the problem and call you at <tel_num> to discuss it further and arrange a convenient time for resolu...",
+            "Greetings [Name], thank you for contacting our support team to discuss brand expansion strategies. We appreciate your..."
+          ]
+        },
+        {
+          "name": "type",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 4,
+          "min": "Change",
+          "max": "Request",
+          "min_length": 6,
+          "max_length": 8,
+          "sample_values": [
+            "Request",
+            "Problem",
+            "Incident"
+          ]
+        },
+        {
+          "name": "queue",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 10,
+          "min": "Billing and Payments",
+          "max": "Technical Support",
+          "min_length": 10,
+          "max_length": 31,
+          "sample_values": [
+            "Billing and Payments",
+            "IT Support",
+            "General Inquiry"
+          ]
+        },
+        {
+          "name": "priority",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 3,
+          "min": "high",
+          "max": "medium",
+          "min_length": 3,
+          "max_length": 6,
+          "sample_values": [
+            "medium",
+            "high",
+            "low"
+          ]
+        },
+        {
+          "name": "language",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 2,
+          "min": "de",
+          "max": "en",
+          "min_length": 2,
+          "max_length": 2,
+          "sample_values": [
+            "de",
+            "en"
+          ]
+        },
+        {
+          "name": "tag_1",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 148,
+          "min": null,
+          "max": null,
+          "min_length": 2,
+          "max_length": 106,
+          "sample_values": [
+            "Backup",
+            "Bug",
+            "Customer"
+          ]
+        },
+        {
+          "name": "tag_2",
+          "inferred_type": "VARCHAR",
+          "null_count": 46,
+          "null_pct": 0.23,
+          "empty_string_count": 0,
+          "distinct_count": 204,
+          "min": "API",
+          "max": "Zoom",
+          "min_length": 2,
+          "max_length": 25,
+          "sample_values": [
+            "Customer",
+            "Integration",
+            "Bug"
+          ]
+        },
+        {
+          "name": "tag_3",
+          "inferred_type": "VARCHAR",
+          "null_count": 95,
+          "null_pct": 0.475,
+          "empty_string_count": 0,
+          "distinct_count": 344,
+          "min": "API",
+          "max": "Xero",
+          "min_length": 2,
+          "max_length": 26,
+          "sample_values": [
+            "Bug",
+            "IT",
+            "Login"
+          ]
+        },
+        {
+          "name": "tag_4",
+          "inferred_type": "VARCHAR",
+          "null_count": 1539,
+          "null_pct": 7.695,
+          "empty_string_count": 0,
+          "distinct_count": 481,
+          "min": "API",
+          "max": "Zoho Books",
+          "min_length": 2,
+          "max_length": 33,
+          "sample_values": [
+            "Documentation",
+            "IT",
+            "Network"
+          ]
+        },
+        {
+          "name": "tag_5",
+          "inferred_type": "VARCHAR",
+          "null_count": 6909,
+          "null_pct": 34.545,
+          "empty_string_count": 0,
+          "distinct_count": 578,
+          "min": "API",
+          "max": "macOS",
+          "min_length": 2,
+          "max_length": 25,
+          "sample_values": [
+            "Performance",
+            "Incident",
+            "Documentation"
+          ]
+        },
+        {
+          "name": "tag_6",
+          "inferred_type": "VARCHAR",
+          "null_count": 12649,
+          "null_pct": 63.245,
+          "empty_string_count": 0,
+          "distinct_count": 566,
+          "min": "AI",
+          "max": "macOS",
+          "min_length": 2,
+          "max_length": 25,
+          "sample_values": [
+            "Feature",
+            "Documentation",
+            "Customer"
+          ]
+        },
+        {
+          "name": "tag_7",
+          "inferred_type": "VARCHAR",
+          "null_count": 16072,
+          "null_pct": 80.36,
+          "empty_string_count": 0,
+          "distinct_count": 492,
+          "min": "API",
+          "max": "macOS",
+          "min_length": 2,
+          "max_length": 27,
+          "sample_values": [
+            "Documentation",
+            "Performance",
+            "IT"
+          ]
+        },
+        {
+          "name": "tag_8",
+          "inferred_type": "VARCHAR",
+          "null_count": 18093,
+          "null_pct": 90.465,
+          "empty_string_count": 0,
+          "distinct_count": 386,
+          "min": "2019",
+          "max": "Zoho",
+          "min_length": 2,
+          "max_length": 25,
+          "sample_values": [
+            "Incident",
+            "Error",
+            "Bug"
+          ]
+        }
+      ]
+    },
+    {
+      "dataset_name": "customer_support",
+      "filename": "dataset-tickets-multi-lang3-4k.csv",
+      "relative_path": "datasets/customer_support/dataset-tickets-multi-lang3-4k.csv",
+      "file_format": "csv",
+      "size_bytes": 6873542,
+      "size_mib": 6.5551,
+      "modified_at": "2026-12-25T18:15:57.992608+00:00",
+      "sha256": "9aae7120cf459fc27561febe29c7757c6d222bfebff50e8baa868991e57b87d1",
+      "source_name": "Kaggle (tobiasbueck/multilingual-customer-support-tickets)",
+      "source_version": "v3_4k",
+      "refresh_strategy": "separate_versioned_snapshots",
+      "row_count": 4000,
+      "column_count": 17,
+      "exact_duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "subject",
+          "inferred_type": "VARCHAR",
+          "null_count": 467,
+          "null_pct": 11.675,
+          "empty_string_count": 0,
+          "distinct_count": 3533,
+          "min": null,
+          "max": null,
+          "min_length": 1,
+          "max_length": 320,
+          "sample_values": [
+            "Urgent: Issue with Zoom Screen Sharing Feature",
+            "Service outage resolution requested for ongoing issues",
+            "Urgente: Interrupci\u00f3n de red por el router ISR4331"
+          ]
+        },
+        {
+          "name": "body",
+          "inferred_type": "VARCHAR",
+          "null_count": 1,
+          "null_pct": 0.025,
+          "empty_string_count": 0,
+          "distinct_count": 3999,
+          "min": null,
+          "max": null,
+          "min_length": 26,
+          "max_length": 2843,
+          "sample_values": [
+            "Estimado equipo de soporte de TI,\n\nEstoy escribiendo para informar un monto de facturaci\u00f3n incorrecto en mi suscripci...",
+            "Dear Customer Support,\n\nI hope this message finds you well. My name is <name>, and I am reaching out regarding recurr...",
+            "Dear IT Services Customer Support,\n\nI hope this message finds you well. I am reaching out to request urgent technical..."
+          ]
+        },
+        {
+          "name": "answer",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 4000,
+          "min": null,
+          "max": null,
+          "min_length": 52,
+          "max_length": 2391,
+          "sample_values": [
+            "Dear <name>,\n\nThank you for reaching out to us regarding the recent service outage affecting your IT Consulting Servi...",
+            "Dear <name>,\n\nThank you for contacting Tech Online Store Customer Support. We're sorry to hear about the issues you'r...",
+            "Dear <name>,\n\nThank you for reaching out. We suggest starting by disabling the extension to see if the issue persists..."
+          ]
+        },
+        {
+          "name": "type",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 4,
+          "min": "Change",
+          "max": "Request",
+          "min_length": 6,
+          "max_length": 8,
+          "sample_values": [
+            "Request",
+            "Problem",
+            "Incident"
+          ]
+        },
+        {
+          "name": "queue",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 10,
+          "min": "Billing and Payments",
+          "max": "Technical Support",
+          "min_length": 10,
+          "max_length": 31,
+          "sample_values": [
+            "Billing and Payments",
+            "IT Support",
+            "Technical Support"
+          ]
+        },
+        {
+          "name": "priority",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 3,
+          "min": "high",
+          "max": "medium",
+          "min_length": 3,
+          "max_length": 6,
+          "sample_values": [
+            "high",
+            "medium",
+            "low"
+          ]
+        },
+        {
+          "name": "language",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 5,
+          "min": "de",
+          "max": "pt",
+          "min_length": 2,
+          "max_length": 2,
+          "sample_values": [
+            "es",
+            "pt",
+            "de"
+          ]
+        },
+        {
+          "name": "business_type",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 9,
+          "min": "Adobe Photoshop 2024",
+          "max": "_IT_Services_",
+          "min_length": 11,
+          "max_length": 28,
+          "sample_values": [
+            "IT Services",
+            "Tech Online Store",
+            "Software Development Company"
+          ]
+        },
+        {
+          "name": "tag_1",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 42,
+          "min": "Account Assistance",
+          "max": "Warranty Claim",
+          "min_length": 10,
+          "max_length": 21,
+          "sample_values": [
+            "Sales Inquiry",
+            "IT Support",
+            "Network Issue"
+          ]
+        },
+        {
+          "name": "tag_2",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 61,
+          "min": "AWS Support",
+          "max": "Warranty Claim",
+          "min_length": 8,
+          "max_length": 21,
+          "sample_values": [
+            "Order Issue",
+            "Software Bug",
+            "IT Support"
+          ]
+        },
+        {
+          "name": "tag_3",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 73,
+          "min": "AWS Management",
+          "max": "Wireless Setup",
+          "min_length": 10,
+          "max_length": 28,
+          "sample_values": [
+            "Incident Report",
+            "Service Notification",
+            "Sales Inquiry"
+          ]
+        },
+        {
+          "name": "tag_4",
+          "inferred_type": "VARCHAR",
+          "null_count": 1,
+          "null_pct": 0.025,
+          "empty_string_count": 0,
+          "distinct_count": 102,
+          "min": "AWS Management",
+          "max": "Wireless Connectivity",
+          "min_length": 9,
+          "max_length": 25,
+          "sample_values": [
+            "Service Recovery",
+            "Order Issue",
+            "Service Notification"
+          ]
+        },
+        {
+          "name": "tag_5",
+          "inferred_type": "VARCHAR",
+          "null_count": 637,
+          "null_pct": 15.925,
+          "empty_string_count": 0,
+          "distinct_count": 94,
+          "min": "AWS Assistance",
+          "max": "Wireless Setup",
+          "min_length": 10,
+          "max_length": 22,
+          "sample_values": [
+            "Service Recovery",
+            "Incident Report",
+            "Cloud Solutions"
+          ]
+        },
+        {
+          "name": "tag_6",
+          "inferred_type": "VARCHAR",
+          "null_count": 1819,
+          "null_pct": 45.475,
+          "empty_string_count": 0,
+          "distinct_count": 89,
+          "min": "AWS Management",
+          "max": "Warranty Claim",
+          "min_length": 10,
+          "max_length": 28,
+          "sample_values": [
+            "Service Recovery",
+            "Incident Report",
+            "System Crash"
+          ]
+        },
+        {
+          "name": "tag_7",
+          "inferred_type": "VARCHAR",
+          "null_count": 2955,
+          "null_pct": 73.875,
+          "empty_string_count": 0,
+          "distinct_count": 72,
+          "min": "AWS Implementation",
+          "max": "WiFi Connectivity",
+          "min_length": 10,
+          "max_length": 25,
+          "sample_values": [
+            "Software Bug",
+            "Cloud Services",
+            "Problem Resolution"
+          ]
+        },
+        {
+          "name": "tag_8",
+          "inferred_type": "VARCHAR",
+          "null_count": 3731,
+          "null_pct": 93.275,
+          "empty_string_count": 0,
+          "distinct_count": 53,
+          "min": "AWS Configuration",
+          "max": "Warranty Claim",
+          "min_length": 10,
+          "max_length": 22,
+          "sample_values": [
+            "Service Recovery",
+            "Cost Optimization",
+            "System Crash"
+          ]
+        },
+        {
+          "name": "tag_9",
+          "inferred_type": "VARCHAR",
+          "null_count": 4000,
+          "null_pct": 100.0,
+          "empty_string_count": 0,
+          "distinct_count": 0,
+          "min": null,
+          "max": null,
+          "min_length": null,
+          "max_length": null,
+          "sample_values": []
+        }
+      ]
+    },
+    {
+      "dataset_name": "ecommerce_olist",
+      "filename": "olist_customers_dataset.csv",
+      "relative_path": "datasets/ecommerce_olist/olist_customers_dataset.csv",
+      "file_format": "csv",
+      "size_bytes": 9033957,
+      "size_mib": 8.6155,
+      "modified_at": "2026-12-25T18:15:54.431560+00:00",
+      "sha256": "983a422239e1712ded753b3bf9ecf47dc73f144d306029dcfa99e70a226883d2",
+      "source_name": "Kaggle (olistbr/brazilian-ecommerce)",
+      "source_version": "snapshot",
+      "refresh_strategy": "versioned_snapshot",
+      "row_count": 99441,
+      "column_count": 5,
+      "exact_duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "customer_id",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 99441,
+          "min": "00012a2ce6f8dcda20d059ce98491703",
+          "max": "ffffe8b65bbe3087b653a978c870db99",
+          "min_length": 32,
+          "max_length": 32,
+          "sample_values": [
+            "18955e83d337fd6b2def6b18a428ac77",
+            "49d0ea0986edde72da777f15456a0ee0",
+            "690172ab319622688d3b4df42f676898"
+          ]
+        },
+        {
+          "name": "customer_unique_id",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 96096,
+          "min": "0000366f3b9a7992bf8c76cfdf3221e2",
+          "max": "ffffd2657e2aad2907e67c3e9daecbeb",
+          "min_length": 32,
+          "max_length": 32,
+          "sample_values": [
+            "1175e95fb47ddff9de6b2b06188f7e0d",
+            "2a7745e1ed516b289ed9b29c7d0539a5",
+            "a96d5cfa0d3181817e2b946f921ea021"
+          ]
+        },
+        {
+          "name": "customer_zip_code_prefix",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 14994,
+          "min": "01003",
+          "max": "99990",
+          "min_length": 5,
+          "max_length": 5,
+          "sample_values": [
+            "09790",
+            "89254",
+            "04534"
+          ]
+        },
+        {
+          "name": "customer_city",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 4119,
+          "min": "abadia dos dourados",
+          "max": "zortea",
+          "min_length": 3,
+          "max_length": 32,
+          "sample_values": [
+            "sao bernardo do campo",
+            "rio de janeiro",
+            "lencois paulista"
+          ]
+        },
+        {
+          "name": "customer_state",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 27,
+          "min": "AC",
+          "max": "TO",
+          "min_length": 2,
+          "max_length": 2,
+          "sample_values": [
+            "SP",
+            "MG",
+            "PR"
+          ]
+        }
+      ]
+    },
+    {
+      "dataset_name": "ecommerce_olist",
+      "filename": "olist_geolocation_dataset.csv",
+      "relative_path": "datasets/ecommerce_olist/olist_geolocation_dataset.csv",
+      "file_format": "csv",
+      "size_bytes": 61273883,
+      "size_mib": 58.4353,
+      "modified_at": "2026-12-25T18:15:54.504072+00:00",
+      "sha256": "b514f6fc991b9566aeba02aa5d67e2c3630f034b60a0e05aa0d082a3b66d88d6",
+      "source_name": "Kaggle (olistbr/brazilian-ecommerce)",
+      "source_version": "snapshot",
+      "refresh_strategy": "versioned_snapshot",
+      "row_count": 1000163,
+      "column_count": 5,
+      "exact_duplicate_rows": 261831,
+      "columns": [
+        {
+          "name": "geolocation_zip_code_prefix",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 19015,
+          "min": "01001",
+          "max": "99990",
+          "min_length": 5,
+          "max_length": 5,
+          "sample_values": [
+            "01046",
+            "01041",
+            "01012"
+          ]
+        },
+        {
+          "name": "geolocation_lat",
+          "inferred_type": "DOUBLE",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 717372,
+          "min": "-36.6053744107061",
+          "max": "45.06593318269697",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "-23.54612896641469",
+            "-23.546923208436723",
+            "-23.543769055769133"
+          ]
+        },
+        {
+          "name": "geolocation_lng",
+          "inferred_type": "DOUBLE",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 717615,
+          "min": "-101.46676644931476",
+          "max": "121.10539381057764",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "-46.64482029837157",
+            "-46.63536053788448",
+            "-46.64122516971552"
+          ]
+        },
+        {
+          "name": "geolocation_city",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 8011,
+          "min": "* cidade",
+          "max": "\u00f3leo",
+          "min_length": 2,
+          "max_length": 38,
+          "sample_values": [
+            "sao paulo",
+            "s\u00e3o paulo"
+          ]
+        },
+        {
+          "name": "geolocation_state",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 27,
+          "min": "AC",
+          "max": "TO",
+          "min_length": 2,
+          "max_length": 2,
+          "sample_values": [
+            "SP"
+          ]
+        }
+      ]
+    },
+    {
+      "dataset_name": "ecommerce_olist",
+      "filename": "olist_order_items_dataset.csv",
+      "relative_path": "datasets/ecommerce_olist/olist_order_items_dataset.csv",
+      "file_format": "csv",
+      "size_bytes": 15438671,
+      "size_mib": 14.7235,
+      "modified_at": "2026-12-25T18:15:54.532831+00:00",
+      "sha256": "0bc4d068c4fe38cbb01bd90e8746e3c613fe7b4baef75fab7b0e329701c3e279",
+      "source_name": "Kaggle (olistbr/brazilian-ecommerce)",
+      "source_version": "snapshot",
+      "refresh_strategy": "versioned_snapshot",
+      "row_count": 112650,
+      "column_count": 7,
+      "exact_duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "order_id",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 98666,
+          "min": "00010242fe8c5a6d1ba2dd792cb16214",
+          "max": "fffe41c64501cc87c801fd61db3f6244",
+          "min_length": 32,
+          "max_length": 32,
+          "sample_values": [
+            "00018f77f2f0320c557190d7a144bdd3",
+            "000229ec398224ef6ca0657da4fc703e",
+            "00042b26cf59d7ce69dfabb4e55b4fd9"
+          ]
+        },
+        {
+          "name": "order_item_id",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 21,
+          "min": "1",
+          "max": "21",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "1",
+            "3",
+            "2"
+          ]
+        },
+        {
+          "name": "product_id",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 32951,
+          "min": "00066f42aeeb9f3007548bb9d3f33c38",
+          "max": "fffe9eeff12fcbd74a2f2b007dde0c58",
+          "min_length": 32,
+          "max_length": 32,
+          "sample_values": [
+            "ac6c3623068f30de03045865e4e10089",
+            "4535b0e1091c278dfd193e5a1d63b39f",
+            "d63c1011f49d98b976c352955b1c4bea"
+          ]
+        },
+        {
+          "name": "seller_id",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 3095,
+          "min": "0015a82c2db000af6aaaf3ae2ecb0532",
+          "max": "ffff564a4f9085cd26170f4732393726",
+          "min_length": 32,
+          "max_length": 32,
+          "sample_values": [
+            "6426d21aca402a131fc0a5d0960a3c90",
+            "1f50f920176fa81dab994f9023523100",
+            "1c129092bf23f28a5930387c980c0dfc"
+          ]
+        },
+        {
+          "name": "shipping_limit_date",
+          "inferred_type": "TIMESTAMP",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 93318,
+          "min": "2016-09-19 00:15:34",
+          "max": "2020-04-09 22:35:08",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "2018-05-16 20:57:03",
+            "2018-03-21 11:10:11",
+            "2017-03-29 13:05:42"
+          ]
+        },
+        {
+          "name": "price",
+          "inferred_type": "DOUBLE",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 5968,
+          "min": "0.85",
+          "max": "6735.0",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "21.9",
+            "19.9",
+            "59.99"
+          ]
+        },
+        {
+          "name": "freight_value",
+          "inferred_type": "DOUBLE",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 6999,
+          "min": "0.0",
+          "max": "409.68",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "17.87",
+            "11.85",
+            "70.75"
+          ]
+        }
+      ]
+    },
+    {
+      "dataset_name": "ecommerce_olist",
+      "filename": "olist_order_payments_dataset.csv",
+      "relative_path": "datasets/ecommerce_olist/olist_order_payments_dataset.csv",
+      "file_format": "csv",
+      "size_bytes": 5777138,
+      "size_mib": 5.5095,
+      "modified_at": "2026-12-25T18:15:54.544006+00:00",
+      "sha256": "4f713964f2815dbbaa40b9488268c55aac3627bfce5aa96cf58d1f3616de3cc0",
+      "source_name": "Kaggle (olistbr/brazilian-ecommerce)",
+      "source_version": "snapshot",
+      "refresh_strategy": "versioned_snapshot",
+      "row_count": 103886,
+      "column_count": 5,
+      "exact_duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "order_id",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 99440,
+          "min": "00010242fe8c5a6d1ba2dd792cb16214",
+          "max": "fffe41c64501cc87c801fd61db3f6244",
+          "min_length": 32,
+          "max_length": 32,
+          "sample_values": [
+            "b81ef226f3fe1789b1e8b2acac839d17",
+            "a9810da82917af2d9aefd1278f1dcfa0",
+            "25e8ea4e93396b6fa0d3dd708e76c1bd"
+          ]
+        },
+        {
+          "name": "payment_sequential",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 29,
+          "min": "1",
+          "max": "29",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "1",
+            "2"
+          ]
+        },
+        {
+          "name": "payment_type",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 5,
+          "min": "boleto",
+          "max": "voucher",
+          "min_length": 6,
+          "max_length": 11,
+          "sample_values": [
+            "credit_card",
+            "boleto",
+            "voucher"
+          ]
+        },
+        {
+          "name": "payment_installments",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 24,
+          "min": "0",
+          "max": "24",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "5",
+            "2",
+            "10"
+          ]
+        },
+        {
+          "name": "payment_value",
+          "inferred_type": "DOUBLE",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 29077,
+          "min": "0.0",
+          "max": "13664.08",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "107.78",
+            "81.16",
+            "51.84"
+          ]
+        }
+      ]
+    },
+    {
+      "dataset_name": "ecommerce_olist",
+      "filename": "olist_order_reviews_dataset.csv",
+      "relative_path": "datasets/ecommerce_olist/olist_order_reviews_dataset.csv",
+      "file_format": "csv",
+      "size_bytes": 14451670,
+      "size_mib": 13.7822,
+      "modified_at": "2026-12-25T18:15:54.573215+00:00",
+      "sha256": "012b61c7593e34f51fa614efdf802b9c7056ce6aae5307ddb93236e7cfc797d7",
+      "source_name": "Kaggle (olistbr/brazilian-ecommerce)",
+      "source_version": "snapshot",
+      "refresh_strategy": "versioned_snapshot",
+      "row_count": 99224,
+      "column_count": 7,
+      "exact_duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "review_id",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 98410,
+          "min": "0001239bc1de2e33cb583967c2ca4c67",
+          "max": "fffefe7a48d22f7b32046421062219d1",
+          "min_length": 32,
+          "max_length": 32,
+          "sample_values": [
+            "4b49719c8a200003f700d3d986ea1a19",
+            "23f75a37effc35d9a915b4e1ad483793",
+            "a2ff510ca4e059c3fefc7a7866571f6f"
+          ]
+        },
+        {
+          "name": "order_id",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 98673,
+          "min": "00010242fe8c5a6d1ba2dd792cb16214",
+          "max": "fffe41c64501cc87c801fd61db3f6244",
+          "min_length": 32,
+          "max_length": 32,
+          "sample_values": [
+            "b18dcdf73be66366873cd26c5724d1dc",
+            "c31a859e34e3adac22f376954e19b39d",
+            "b9bf720beb4ab3728760088589c62129"
+          ]
+        },
+        {
+          "name": "review_score",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 5,
+          "min": "1",
+          "max": "5",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "1",
+            "3",
+            "2"
+          ]
+        },
+        {
+          "name": "review_comment_title",
+          "inferred_type": "VARCHAR",
+          "null_count": 87656,
+          "null_pct": 88.3415,
+          "empty_string_count": 0,
+          "distinct_count": 4527,
+          "min": " ",
+          "max": "\ud83d\udd1f ",
+          "min_length": 1,
+          "max_length": 26,
+          "sample_values": [
+            "recomendo",
+            "Super recomendo",
+            "N\u00e3o chegou meu produto "
+          ]
+        },
+        {
+          "name": "review_comment_message",
+          "inferred_type": "VARCHAR",
+          "null_count": 58247,
+          "null_pct": 58.7025,
+          "empty_string_count": 0,
+          "distinct_count": 36159,
+          "min": null,
+          "max": null,
+          "min_length": 1,
+          "max_length": 208,
+          "sample_values": [
+            "Loja nota 10",
+            "Sempre compro pela Internet e a entrega ocorre antes do prazo combinado, que acredito ser o prazo m\u00e1ximo. No stark o ...",
+            "Recebi exatamente o que esperava. As demais encomendas de outros vendedores atrasaram, mas esta chegou no prazo."
+          ]
+        },
+        {
+          "name": "review_creation_date",
+          "inferred_type": "TIMESTAMP",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 636,
+          "min": "2016-10-02 00:00:00",
+          "max": "2018-08-31 00:00:00",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "2018-04-13 00:00:00",
+            "2018-08-14 00:00:00",
+            "2017-05-17 00:00:00"
+          ]
+        },
+        {
+          "name": "review_answer_timestamp",
+          "inferred_type": "TIMESTAMP",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 98248,
+          "min": "2016-10-07 18:32:28",
+          "max": "2018-10-29 12:27:35",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "2018-03-11 03:05:13",
+            "2018-05-24 03:00:01",
+            "2018-03-26 15:58:32"
+          ]
+        }
+      ]
+    },
+    {
+      "dataset_name": "ecommerce_olist",
+      "filename": "olist_orders_dataset.csv",
+      "relative_path": "datasets/ecommerce_olist/olist_orders_dataset.csv",
+      "file_format": "csv",
+      "size_bytes": 17654914,
+      "size_mib": 16.837,
+      "modified_at": "2026-12-25T18:15:54.604220+00:00",
+      "sha256": "8df58ef3d2d7e9944010f7beecd9b75367f5588ec6e3c91cec19ae3345ef9ecf",
+      "source_name": "Kaggle (olistbr/brazilian-ecommerce)",
+      "source_version": "snapshot",
+      "refresh_strategy": "versioned_snapshot",
+      "row_count": 99441,
+      "column_count": 8,
+      "exact_duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "order_id",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 99441,
+          "min": "00010242fe8c5a6d1ba2dd792cb16214",
+          "max": "fffe41c64501cc87c801fd61db3f6244",
+          "min_length": 32,
+          "max_length": 32,
+          "sample_values": [
+            "53cdb2fc8bc7dce0b6741e2150273451",
+            "136cce7faa42fdb2cefd53fdc79a6098",
+            "e69bfb5eb88e0ed6a785585b27e16dbf"
+          ]
+        },
+        {
+          "name": "customer_id",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 99441,
+          "min": "00012a2ce6f8dcda20d059ce98491703",
+          "max": "ffffe8b65bbe3087b653a978c870db99",
+          "min_length": 32,
+          "max_length": 32,
+          "sample_values": [
+            "ed0271e0b7da060a393796590e7b737a",
+            "494dded5b201313c64ed7f100595b95c",
+            "19402a48fe860416adf93348aba37740"
+          ]
+        },
+        {
+          "name": "order_status",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 8,
+          "min": "approved",
+          "max": "unavailable",
+          "min_length": 7,
+          "max_length": 11,
+          "sample_values": [
+            "invoiced",
+            "shipped",
+            "delivered"
+          ]
+        },
+        {
+          "name": "order_purchase_timestamp",
+          "inferred_type": "TIMESTAMP",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 98875,
+          "min": "2016-09-04 21:15:19",
+          "max": "2018-10-17 17:30:18",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "2017-10-02 10:56:33",
+            "2017-11-18 19:28:06",
+            "2018-06-07 19:03:12"
+          ]
+        },
+        {
+          "name": "order_approved_at",
+          "inferred_type": "TIMESTAMP",
+          "null_count": 160,
+          "null_pct": 0.1609,
+          "empty_string_count": 0,
+          "distinct_count": 90733,
+          "min": "2016-09-15 12:16:38",
+          "max": "2018-09-03 17:40:06",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "2017-10-02 11:07:15",
+            "2017-07-29 12:05:32",
+            "2018-01-02 19:09:04"
+          ]
+        },
+        {
+          "name": "order_delivered_carrier_date",
+          "inferred_type": "TIMESTAMP",
+          "null_count": 1783,
+          "null_pct": 1.793,
+          "empty_string_count": 0,
+          "distinct_count": 81018,
+          "min": "2016-10-08 10:34:01",
+          "max": "2018-09-11 19:48:28",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "2017-10-04 19:55:00",
+            "2018-02-14 19:46:34",
+            "2017-05-22 10:07:46"
+          ]
+        },
+        {
+          "name": "order_delivered_customer_date",
+          "inferred_type": "TIMESTAMP",
+          "null_count": 2965,
+          "null_pct": 2.9817,
+          "empty_string_count": 0,
+          "distinct_count": 95664,
+          "min": "2016-10-11 13:46:32",
+          "max": "2018-10-17 13:22:46",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "2017-07-26 10:57:55",
+            "2018-03-12 23:36:26",
+            "2017-11-08 22:22:00"
+          ]
+        },
+        {
+          "name": "order_estimated_delivery_date",
+          "inferred_type": "TIMESTAMP",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 459,
+          "min": "2016-09-30 00:00:00",
+          "max": "2018-11-12 00:00:00",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "2018-08-13 00:00:00",
+            "2017-09-28 00:00:00",
+            "2018-03-28 00:00:00"
+          ]
+        }
+      ]
+    },
+    {
+      "dataset_name": "ecommerce_olist",
+      "filename": "olist_products_dataset.csv",
+      "relative_path": "datasets/ecommerce_olist/olist_products_dataset.csv",
+      "file_format": "csv",
+      "size_bytes": 2379446,
+      "size_mib": 2.2692,
+      "modified_at": "2026-12-25T18:15:54.608886+00:00",
+      "sha256": "3e6569628a17fbc75fd206ee357b59e20364b9afa90f5b6cd5b4d624c58aa9cc",
+      "source_name": "Kaggle (olistbr/brazilian-ecommerce)",
+      "source_version": "snapshot",
+      "refresh_strategy": "versioned_snapshot",
+      "row_count": 32951,
+      "column_count": 9,
+      "exact_duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "product_id",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 32951,
+          "min": "00066f42aeeb9f3007548bb9d3f33c38",
+          "max": "fffe9eeff12fcbd74a2f2b007dde0c58",
+          "min_length": 32,
+          "max_length": 32,
+          "sample_values": [
+            "cef67bcfe19066a932b7673e239eb23d",
+            "41d3672d4792049fa1779bb35283ed13",
+            "37cc742be07708b53a98702e77a21a02"
+          ]
+        },
+        {
+          "name": "product_category_name",
+          "inferred_type": "VARCHAR",
+          "null_count": 610,
+          "null_pct": 1.8512,
+          "empty_string_count": 0,
+          "distinct_count": 73,
+          "min": null,
+          "max": null,
+          "min_length": 3,
+          "max_length": 46,
+          "sample_values": [
+            "artes",
+            "utilidades_domesticas",
+            "brinquedos"
+          ]
+        },
+        {
+          "name": "product_name_lenght",
+          "inferred_type": "BIGINT",
+          "null_count": 610,
+          "null_pct": 1.8512,
+          "empty_string_count": 0,
+          "distinct_count": 66,
+          "min": "5",
+          "max": "76",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "40",
+            "27",
+            "37"
+          ]
+        },
+        {
+          "name": "product_description_lenght",
+          "inferred_type": "BIGINT",
+          "null_count": 610,
+          "null_pct": 1.8512,
+          "empty_string_count": 0,
+          "distinct_count": 2960,
+          "min": "4",
+          "max": "3992",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "261",
+            "745",
+            "1272"
+          ]
+        },
+        {
+          "name": "product_photos_qty",
+          "inferred_type": "BIGINT",
+          "null_count": 610,
+          "null_pct": 1.8512,
+          "empty_string_count": 0,
+          "distinct_count": 19,
+          "min": "1",
+          "max": "20",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "1",
+            "3",
+            "2"
+          ]
+        },
+        {
+          "name": "product_weight_g",
+          "inferred_type": "BIGINT",
+          "null_count": 2,
+          "null_pct": 0.0061,
+          "empty_string_count": 0,
+          "distinct_count": 2204,
+          "min": "0",
+          "max": "40425",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "225",
+            "154",
+            "371"
+          ]
+        },
+        {
+          "name": "product_length_cm",
+          "inferred_type": "BIGINT",
+          "null_count": 2,
+          "null_pct": 0.0061,
+          "empty_string_count": 0,
+          "distinct_count": 99,
+          "min": "7",
+          "max": "105",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "16",
+            "18",
+            "38"
+          ]
+        },
+        {
+          "name": "product_height_cm",
+          "inferred_type": "BIGINT",
+          "null_count": 2,
+          "null_pct": 0.0061,
+          "empty_string_count": 0,
+          "distinct_count": 102,
+          "min": "2",
+          "max": "105",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "18",
+            "17",
+            "24"
+          ]
+        },
+        {
+          "name": "product_width_cm",
+          "inferred_type": "BIGINT",
+          "null_count": 2,
+          "null_pct": 0.0061,
+          "empty_string_count": 0,
+          "distinct_count": 95,
+          "min": "6",
+          "max": "118",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "20",
+            "15",
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "dataset_name": "ecommerce_olist",
+      "filename": "olist_sellers_dataset.csv",
+      "relative_path": "datasets/ecommerce_olist/olist_sellers_dataset.csv",
+      "file_format": "csv",
+      "size_bytes": 174703,
+      "size_mib": 0.1666,
+      "modified_at": "2026-12-25T18:15:54.609408+00:00",
+      "sha256": "1f643d2b950373b85735e7794b20986f528d7a000432e7c6f9bcbb44d0846a0e",
+      "source_name": "Kaggle (olistbr/brazilian-ecommerce)",
+      "source_version": "snapshot",
+      "refresh_strategy": "versioned_snapshot",
+      "row_count": 3095,
+      "column_count": 4,
+      "exact_duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "seller_id",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 3095,
+          "min": "0015a82c2db000af6aaaf3ae2ecb0532",
+          "max": "ffff564a4f9085cd26170f4732393726",
+          "min_length": 32,
+          "max_length": 32,
+          "sample_values": [
+            "d1b65fc7debc3361ea86b5f14c68d2e2",
+            "e38db885400cd35c71dfd162f2c1dbcf",
+            "f7496d659ca9fdaf323c0aae84176632"
+          ]
+        },
+        {
+          "name": "seller_zip_code_prefix",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 2246,
+          "min": "01001",
+          "max": "99730",
+          "min_length": 5,
+          "max_length": 5,
+          "sample_values": [
+            "13844",
+            "55325",
+            "88705"
+          ]
+        },
+        {
+          "name": "seller_city",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 611,
+          "min": "04482255",
+          "max": "xaxim",
+          "min_length": 2,
+          "max_length": 40,
+          "sample_values": [
+            "rio de janeiro",
+            "brejao",
+            "anapolis"
+          ]
+        },
+        {
+          "name": "seller_state",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 23,
+          "min": "AC",
+          "max": "SP",
+          "min_length": 2,
+          "max_length": 2,
+          "sample_values": [
+            "SP",
+            "PR",
+            "DF"
+          ]
+        }
+      ]
+    },
+    {
+      "dataset_name": "ecommerce_olist",
+      "filename": "product_category_name_translation.csv",
+      "relative_path": "datasets/ecommerce_olist/product_category_name_translation.csv",
+      "file_format": "csv",
+      "size_bytes": 2613,
+      "size_mib": 0.0025,
+      "modified_at": "2026-12-25T18:15:54.609550+00:00",
+      "sha256": "a81f0d1f27b27e7293f761bc79e3ce8f348ee39c4b3ed3e49bde38f478586278",
+      "source_name": "Kaggle (olistbr/brazilian-ecommerce)",
+      "source_version": "snapshot",
+      "refresh_strategy": "versioned_snapshot",
+      "row_count": 71,
+      "column_count": 2,
+      "exact_duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "product_category_name",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 71,
+          "min": null,
+          "max": null,
+          "min_length": 3,
+          "max_length": 46,
+          "sample_values": [
+            "beleza_saude",
+            "automotivo",
+            "cama_mesa_banho"
+          ]
+        },
+        {
+          "name": "product_category_name_english",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 71,
+          "min": "agro_industry_and_commerce",
+          "max": "watches_gifts",
+          "min_length": 3,
+          "max_length": 39,
+          "sample_values": [
+            "health_beauty",
+            "furniture_decor",
+            "perfumery"
+          ]
+        }
+      ]
+    },
+    {
+      "dataset_name": "financial_transactions",
+      "filename": "PS_20174392719_1491204439457_log.csv",
+      "relative_path": "datasets/financial_transactions/PS_20174392719_1491204439457_log.csv",
+      "file_format": "csv",
+      "size_bytes": 493534783,
+      "size_mib": 470.6714,
+      "modified_at": "2026-12-25T18:16:11.911042+00:00",
+      "sha256": "16910f90577b0d981bf8ff289714510bb89bc71bff7d3f220f024e287e4eea6b",
+      "source_name": "Kaggle (ealaxi/paysim1)",
+      "source_version": "snapshot",
+      "refresh_strategy": "versioned_snapshot",
+      "row_count": 6362620,
+      "column_count": 11,
+      "exact_duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "step",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 743,
+          "min": "1",
+          "max": "743",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "1"
+          ]
+        },
+        {
+          "name": "type",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 5,
+          "min": "CASH_IN",
+          "max": "TRANSFER",
+          "min_length": 5,
+          "max_length": 8,
+          "sample_values": [
+            "CASH_OUT",
+            "DEBIT",
+            "PAYMENT"
+          ]
+        },
+        {
+          "name": "amount",
+          "inferred_type": "DOUBLE",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 5316900,
+          "min": "0.0",
+          "max": "92445516.64",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "9839.64",
+            "181.0",
+            "7861.64"
+          ]
+        },
+        {
+          "name": "nameOrig",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 6353307,
+          "min": "C1000000639",
+          "max": "C999999784",
+          "min_length": 5,
+          "max_length": 11,
+          "sample_values": [
+            "C1716932897",
+            "C905080434",
+            "C761750706"
+          ]
+        },
+        {
+          "name": "oldbalanceOrg",
+          "inferred_type": "DOUBLE",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 1845844,
+          "min": "0.0",
+          "max": "59585040.37",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "21249.0",
+            "181.0",
+            "53860.0"
+          ]
+        },
+        {
+          "name": "newbalanceOrig",
+          "inferred_type": "DOUBLE",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 2682586,
+          "min": "0.0",
+          "max": "49585040.37",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "160296.36",
+            "0.0",
+            "46042.29"
+          ]
+        },
+        {
+          "name": "nameDest",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 2722362,
+          "min": "C1000004082",
+          "max": "M999999784",
+          "min_length": 2,
+          "max_length": 11,
+          "sample_values": [
+            "M2044282225",
+            "M1230701703",
+            "M1404932042"
+          ]
+        },
+        {
+          "name": "oldbalanceDest",
+          "inferred_type": "DOUBLE",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 3614697,
+          "min": "0.0",
+          "max": "356015889.35",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "0.0",
+            "10845.0",
+            "22425.0"
+          ]
+        },
+        {
+          "name": "newbalanceDest",
+          "inferred_type": "DOUBLE",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 3555499,
+          "min": "0.0",
+          "max": "356179278.92",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "0.0",
+            "51513.44",
+            "2719172.89"
+          ]
+        },
+        {
+          "name": "isFraud",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 2,
+          "min": "0",
+          "max": "1",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "isFlaggedFraud",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 2,
+          "min": "0",
+          "max": "1",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "dataset_name": "hr_analytics",
+      "filename": "WA_Fn-UseC_-HR-Employee-Attrition.csv",
+      "relative_path": "datasets/hr_analytics/WA_Fn-UseC_-HR-Employee-Attrition.csv",
+      "file_format": "csv",
+      "size_bytes": 227977,
+      "size_mib": 0.2174,
+      "modified_at": "2026-12-25T18:15:49.535385+00:00",
+      "sha256": "a5c31e38bd7fafc9bc333884eb181b06b41b8e5e488e8f7ccb27199fb3be7659",
+      "source_name": "Kaggle (pavansubhasht/ibm-hr-analytics-attrition-dataset)",
+      "source_version": "snapshot",
+      "refresh_strategy": "versioned_snapshot",
+      "row_count": 1470,
+      "column_count": 35,
+      "exact_duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "Age",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 43,
+          "min": "18",
+          "max": "60",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "49",
+            "33",
+            "27"
+          ]
+        },
+        {
+          "name": "Attrition",
+          "inferred_type": "BOOLEAN",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 2,
+          "min": "False",
+          "max": "True",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "False",
+            "True"
+          ]
+        },
+        {
+          "name": "BusinessTravel",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 3,
+          "min": "Non-Travel",
+          "max": "Travel_Rarely",
+          "min_length": 10,
+          "max_length": 17,
+          "sample_values": [
+            "Travel_Frequently",
+            "Travel_Rarely",
+            "Non-Travel"
+          ]
+        },
+        {
+          "name": "DailyRate",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 886,
+          "min": "102",
+          "max": "1499",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "279",
+            "1373",
+            "1324"
+          ]
+        },
+        {
+          "name": "Department",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 3,
+          "min": "Human Resources",
+          "max": "Sales",
+          "min_length": 5,
+          "max_length": 22,
+          "sample_values": [
+            "Sales",
+            "Research & Development"
+          ]
+        },
+        {
+          "name": "DistanceFromHome",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 29,
+          "min": "1",
+          "max": "29",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "1",
+            "23",
+            "27"
+          ]
+        },
+        {
+          "name": "Education",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 5,
+          "min": "1",
+          "max": "5",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "1",
+            "3",
+            "2"
+          ]
+        },
+        {
+          "name": "EducationField",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 6,
+          "min": "Human Resources",
+          "max": "Technical Degree",
+          "min_length": 5,
+          "max_length": 16,
+          "sample_values": [
+            "Life Sciences",
+            "Medical",
+            "Marketing"
+          ]
+        },
+        {
+          "name": "EmployeeCount",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 1,
+          "min": "1",
+          "max": "1",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "1"
+          ]
+        },
+        {
+          "name": "EmployeeNumber",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 1470,
+          "min": "1",
+          "max": "2068",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "1",
+            "10",
+            "12"
+          ]
+        },
+        {
+          "name": "EnvironmentSatisfaction",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 4,
+          "min": "1",
+          "max": "4",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "1",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "name": "Gender",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 2,
+          "min": "Female",
+          "max": "Male",
+          "min_length": 4,
+          "max_length": 6,
+          "sample_values": [
+            "Female",
+            "Male"
+          ]
+        },
+        {
+          "name": "HourlyRate",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 71,
+          "min": "30",
+          "max": "100",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "94",
+            "61",
+            "92"
+          ]
+        },
+        {
+          "name": "JobInvolvement",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 4,
+          "min": "1",
+          "max": "4",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "1",
+            "3",
+            "2"
+          ]
+        },
+        {
+          "name": "JobLevel",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 5,
+          "min": "1",
+          "max": "5",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "1",
+            "3",
+            "2"
+          ]
+        },
+        {
+          "name": "JobRole",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 9,
+          "min": "Healthcare Representative",
+          "max": "Sales Representative",
+          "min_length": 7,
+          "max_length": 25,
+          "sample_values": [
+            "Sales Executive",
+            "Manager",
+            "Research Scientist"
+          ]
+        },
+        {
+          "name": "JobSatisfaction",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 4,
+          "min": "1",
+          "max": "4",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "1",
+            "3",
+            "2"
+          ]
+        },
+        {
+          "name": "MaritalStatus",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 3,
+          "min": "Divorced",
+          "max": "Single",
+          "min_length": 6,
+          "max_length": 8,
+          "sample_values": [
+            "Single",
+            "Married",
+            "Divorced"
+          ]
+        },
+        {
+          "name": "MonthlyIncome",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 1349,
+          "min": "1009",
+          "max": "19999",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "5993",
+            "2670",
+            "9526"
+          ]
+        },
+        {
+          "name": "MonthlyRate",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 1427,
+          "min": "2094",
+          "max": "26999",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "16632",
+            "12682",
+            "12947"
+          ]
+        },
+        {
+          "name": "NumCompaniesWorked",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 10,
+          "min": "0",
+          "max": "9",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "9",
+            "0",
+            "5"
+          ]
+        },
+        {
+          "name": "Over18",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 1,
+          "min": "Y",
+          "max": "Y",
+          "min_length": 1,
+          "max_length": 1,
+          "sample_values": [
+            "Y"
+          ]
+        },
+        {
+          "name": "OverTime",
+          "inferred_type": "BOOLEAN",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 2,
+          "min": "False",
+          "max": "True",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "False",
+            "True"
+          ]
+        },
+        {
+          "name": "PercentSalaryHike",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 15,
+          "min": "11",
+          "max": "25",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "11",
+            "20",
+            "22"
+          ]
+        },
+        {
+          "name": "PerformanceRating",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 2,
+          "min": "3",
+          "max": "4",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "3",
+            "4"
+          ]
+        },
+        {
+          "name": "RelationshipSatisfaction",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 4,
+          "min": "1",
+          "max": "4",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "3",
+            "4",
+            "2"
+          ]
+        },
+        {
+          "name": "StandardHours",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 1,
+          "min": "80",
+          "max": "80",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "80"
+          ]
+        },
+        {
+          "name": "StockOptionLevel",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 4,
+          "min": "0",
+          "max": "3",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "0",
+            "2",
+            "3"
+          ]
+        },
+        {
+          "name": "TotalWorkingYears",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 40,
+          "min": "0",
+          "max": "40",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "17",
+            "5",
+            "31"
+          ]
+        },
+        {
+          "name": "TrainingTimesLastYear",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 7,
+          "min": "0",
+          "max": "6",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "0",
+            "5",
+            "2"
+          ]
+        },
+        {
+          "name": "WorkLifeBalance",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 4,
+          "min": "1",
+          "max": "4",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "1",
+            "3",
+            "2"
+          ]
+        },
+        {
+          "name": "YearsAtCompany",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 37,
+          "min": "0",
+          "max": "40",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "0",
+            "9",
+            "5"
+          ]
+        },
+        {
+          "name": "YearsInCurrentRole",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 19,
+          "min": "0",
+          "max": "18",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "0",
+            "5",
+            "9"
+          ]
+        },
+        {
+          "name": "YearsSinceLastPromotion",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 16,
+          "min": "0",
+          "max": "15",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "0",
+            "5",
+            "15"
+          ]
+        },
+        {
+          "name": "YearsWithCurrManager",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 18,
+          "min": "0",
+          "max": "17",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "5",
+            "0",
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "dataset_name": "nyc_taxi",
+      "filename": "taxi_zone_lookup.csv",
+      "relative_path": "datasets/nyc_taxi/taxi_zone_lookup.csv",
+      "file_format": "csv",
+      "size_bytes": 12331,
+      "size_mib": 0.0118,
+      "modified_at": "2026-12-25T18:15:34.723866+00:00",
+      "sha256": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed",
+      "source_name": "NYC TLC Trip Record Data (CloudFront)",
+      "source_version": "2025-01",
+      "refresh_strategy": "monthly_file",
+      "row_count": 265,
+      "column_count": 4,
+      "exact_duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "LocationID",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 265,
+          "min": "1",
+          "max": "265",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "3",
+            "11",
+            "19"
+          ]
+        },
+        {
+          "name": "Borough",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 8,
+          "min": "Bronx",
+          "max": "Unknown",
+          "min_length": 3,
+          "max_length": 13,
+          "sample_values": [
+            "Bronx",
+            "Manhattan",
+            "Staten Island"
+          ]
+        },
+        {
+          "name": "Zone",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 262,
+          "min": null,
+          "max": null,
+          "min_length": 3,
+          "max_length": 45,
+          "sample_values": [
+            "Astoria",
+            "Auburndale",
+            "Battery Park"
+          ]
+        },
+        {
+          "name": "service_zone",
+          "inferred_type": "VARCHAR",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 5,
+          "min": "Airports",
+          "max": "Yellow Zone",
+          "min_length": 3,
+          "max_length": 11,
+          "sample_values": [
+            "Boro Zone",
+            "EWR",
+            "Yellow Zone"
+          ]
+        }
+      ]
+    },
+    {
+      "dataset_name": "nyc_taxi",
+      "filename": "yellow_tripdata_2025-01.parquet",
+      "relative_path": "datasets/nyc_taxi/yellow_tripdata_2025-01.parquet",
+      "file_format": "parquet",
+      "size_bytes": 59158238,
+      "size_mib": 56.4177,
+      "modified_at": "2026-12-25T18:15:34.659995+00:00",
+      "sha256": "9af277e4c0d3f9deb30644da822981e1e7df6af58313170fd3aa8a474485488a",
+      "source_name": "NYC TLC Trip Record Data (CloudFront)",
+      "source_version": "2025-01",
+      "refresh_strategy": "monthly_file",
+      "parquet_num_row_groups": 4,
+      "parquet_schema": [
+        {
+          "name": "VendorID",
+          "arrow_type": "int32",
+          "nullable": true
+        },
+        {
+          "name": "tpep_pickup_datetime",
+          "arrow_type": "timestamp[us]",
+          "nullable": true
+        },
+        {
+          "name": "tpep_dropoff_datetime",
+          "arrow_type": "timestamp[us]",
+          "nullable": true
+        },
+        {
+          "name": "passenger_count",
+          "arrow_type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "trip_distance",
+          "arrow_type": "double",
+          "nullable": true
+        },
+        {
+          "name": "RatecodeID",
+          "arrow_type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "store_and_fwd_flag",
+          "arrow_type": "large_string",
+          "nullable": true
+        },
+        {
+          "name": "PULocationID",
+          "arrow_type": "int32",
+          "nullable": true
+        },
+        {
+          "name": "DOLocationID",
+          "arrow_type": "int32",
+          "nullable": true
+        },
+        {
+          "name": "payment_type",
+          "arrow_type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "fare_amount",
+          "arrow_type": "double",
+          "nullable": true
+        },
+        {
+          "name": "extra",
+          "arrow_type": "double",
+          "nullable": true
+        },
+        {
+          "name": "mta_tax",
+          "arrow_type": "double",
+          "nullable": true
+        },
+        {
+          "name": "tip_amount",
+          "arrow_type": "double",
+          "nullable": true
+        },
+        {
+          "name": "tolls_amount",
+          "arrow_type": "double",
+          "nullable": true
+        },
+        {
+          "name": "improvement_surcharge",
+          "arrow_type": "double",
+          "nullable": true
+        },
+        {
+          "name": "total_amount",
+          "arrow_type": "double",
+          "nullable": true
+        },
+        {
+          "name": "congestion_surcharge",
+          "arrow_type": "double",
+          "nullable": true
+        },
+        {
+          "name": "Airport_fee",
+          "arrow_type": "double",
+          "nullable": true
+        },
+        {
+          "name": "cbd_congestion_fee",
+          "arrow_type": "double",
+          "nullable": true
+        }
+      ],
+      "row_count": 3475226,
+      "column_count": 20,
+      "exact_duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "VendorID",
+          "inferred_type": "INTEGER",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 4,
+          "min": "1",
+          "max": "7",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "1",
+            "2"
+          ]
+        },
+        {
+          "name": "tpep_pickup_datetime",
+          "inferred_type": "TIMESTAMP",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 1672077,
+          "min": "2024-12-31 20:47:55",
+          "max": "2025-02-01 00:00:44",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "2025-01-01 00:44:04",
+            "2025-01-01 00:48:24",
+            "2025-01-01 00:39:27"
+          ]
+        },
+        {
+          "name": "tpep_dropoff_datetime",
+          "inferred_type": "TIMESTAMP",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 1671993,
+          "min": "2024-12-18 07:52:40",
+          "max": "2025-02-01 23:44:11",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "2025-01-01 00:26:59",
+            "2025-01-01 00:25:06",
+            "2025-01-01 00:51:51"
+          ]
+        },
+        {
+          "name": "passenger_count",
+          "inferred_type": "BIGINT",
+          "null_count": 540149,
+          "null_pct": 15.5428,
+          "empty_string_count": 0,
+          "distinct_count": 10,
+          "min": "0",
+          "max": "9",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "0",
+            "2",
+            "1"
+          ]
+        },
+        {
+          "name": "trip_distance",
+          "inferred_type": "DOUBLE",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 4545,
+          "min": "0.0",
+          "max": "276423.57",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "0.52",
+            "2.5",
+            "1.19"
+          ]
+        },
+        {
+          "name": "RatecodeID",
+          "inferred_type": "BIGINT",
+          "null_count": 540149,
+          "null_pct": 15.5428,
+          "empty_string_count": 0,
+          "distinct_count": 7,
+          "min": "1",
+          "max": "99",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "1"
+          ]
+        },
+        {
+          "name": "store_and_fwd_flag",
+          "inferred_type": "VARCHAR",
+          "null_count": 540149,
+          "null_pct": 15.5428,
+          "empty_string_count": 0,
+          "distinct_count": 2,
+          "min": "N",
+          "max": "Y",
+          "min_length": 1,
+          "max_length": 1,
+          "sample_values": [
+            "N"
+          ]
+        },
+        {
+          "name": "PULocationID",
+          "inferred_type": "INTEGER",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 261,
+          "min": "1",
+          "max": "265",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "236",
+            "239",
+            "237"
+          ]
+        },
+        {
+          "name": "DOLocationID",
+          "inferred_type": "INTEGER",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 260,
+          "min": "1",
+          "max": "265",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "237",
+            "116",
+            "68"
+          ]
+        },
+        {
+          "name": "payment_type",
+          "inferred_type": "BIGINT",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 6,
+          "min": "0",
+          "max": "5",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "1",
+            "2",
+            "4"
+          ]
+        },
+        {
+          "name": "fare_amount",
+          "inferred_type": "DOUBLE",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 11538,
+          "min": "-900.0",
+          "max": "863372.12",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "5.1",
+            "11.4",
+            "10.0"
+          ]
+        },
+        {
+          "name": "extra",
+          "inferred_type": "DOUBLE",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 77,
+          "min": "-7.5",
+          "max": "15.0",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "-1.0",
+            "3.5",
+            "1.0"
+          ]
+        },
+        {
+          "name": "mta_tax",
+          "inferred_type": "DOUBLE",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 9,
+          "min": "-0.5",
+          "max": "10.5",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "-0.5",
+            "0.5"
+          ]
+        },
+        {
+          "name": "tip_amount",
+          "inferred_type": "DOUBLE",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 4197,
+          "min": "-86.0",
+          "max": "400.0",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "4.25",
+            "10.0",
+            "6.03"
+          ]
+        },
+        {
+          "name": "tolls_amount",
+          "inferred_type": "DOUBLE",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 1234,
+          "min": "-126.94",
+          "max": "170.94",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "0.0"
+          ]
+        },
+        {
+          "name": "improvement_surcharge",
+          "inferred_type": "DOUBLE",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 4,
+          "min": "-1.0",
+          "max": "1.0",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "-1.0",
+            "1.0"
+          ]
+        },
+        {
+          "name": "total_amount",
+          "inferred_type": "DOUBLE",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 21995,
+          "min": "-901.0",
+          "max": "863380.37",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "24.1",
+            "19.2",
+            "22.7"
+          ]
+        },
+        {
+          "name": "congestion_surcharge",
+          "inferred_type": "DOUBLE",
+          "null_count": 540149,
+          "null_pct": 15.5428,
+          "empty_string_count": 0,
+          "distinct_count": 3,
+          "min": "-2.5",
+          "max": "2.5",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "2.5",
+            "0.0",
+            "-2.5"
+          ]
+        },
+        {
+          "name": "Airport_fee",
+          "inferred_type": "DOUBLE",
+          "null_count": 540149,
+          "null_pct": 15.5428,
+          "empty_string_count": 0,
+          "distinct_count": 7,
+          "min": "-1.75",
+          "max": "6.75",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "0.0"
+          ]
+        },
+        {
+          "name": "cbd_congestion_fee",
+          "inferred_type": "DOUBLE",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "empty_string_count": 0,
+          "distinct_count": 3,
+          "min": "-0.75",
+          "max": "0.75",
+          "min_length": null,
+          "max_length": null,
+          "sample_values": [
+            "0.0"
+          ]
+        }
+      ]
+    }
+  ],
+  "primary_key_checks": [
+    {
+      "table": "v_ecommerce_olist_olist_orders_dataset",
+      "columns": [
+        "order_id"
+      ],
+      "total_rows": 99441,
+      "distinct_key_count": 99441,
+      "null_key_rows": 0,
+      "duplicate_key_rows": 0,
+      "is_valid_pk": true
+    },
+    {
+      "table": "v_ecommerce_olist_olist_customers_dataset",
+      "columns": [
+        "customer_id"
+      ],
+      "total_rows": 99441,
+      "distinct_key_count": 99441,
+      "null_key_rows": 0,
+      "duplicate_key_rows": 0,
+      "is_valid_pk": true
+    },
+    {
+      "table": "v_ecommerce_olist_olist_customers_dataset",
+      "columns": [
+        "customer_unique_id"
+      ],
+      "total_rows": 99441,
+      "distinct_key_count": 96096,
+      "null_key_rows": 0,
+      "duplicate_key_rows": 3345,
+      "is_valid_pk": false
+    },
+    {
+      "table": "v_ecommerce_olist_olist_products_dataset",
+      "columns": [
+        "product_id"
+      ],
+      "total_rows": 32951,
+      "distinct_key_count": 32951,
+      "null_key_rows": 0,
+      "duplicate_key_rows": 0,
+      "is_valid_pk": true
+    },
+    {
+      "table": "v_ecommerce_olist_olist_sellers_dataset",
+      "columns": [
+        "seller_id"
+      ],
+      "total_rows": 3095,
+      "distinct_key_count": 3095,
+      "null_key_rows": 0,
+      "duplicate_key_rows": 0,
+      "is_valid_pk": true
+    },
+    {
+      "table": "v_ecommerce_olist_olist_order_items_dataset",
+      "columns": [
+        "order_id",
+        "order_item_id"
+      ],
+      "total_rows": 112650,
+      "distinct_key_count": 112650,
+      "null_key_rows": 0,
+      "duplicate_key_rows": 0,
+      "is_valid_pk": true
+    },
+    {
+      "table": "v_ecommerce_olist_olist_order_payments_dataset",
+      "columns": [
+        "order_id",
+        "payment_sequential"
+      ],
+      "total_rows": 103886,
+      "distinct_key_count": 103886,
+      "null_key_rows": 0,
+      "duplicate_key_rows": 0,
+      "is_valid_pk": true
+    },
+    {
+      "table": "v_ecommerce_olist_olist_order_reviews_dataset",
+      "columns": [
+        "review_id"
+      ],
+      "total_rows": 99224,
+      "distinct_key_count": 98410,
+      "null_key_rows": 0,
+      "duplicate_key_rows": 814,
+      "is_valid_pk": false
+    },
+    {
+      "table": "v_ecommerce_olist_olist_order_reviews_dataset",
+      "columns": [
+        "review_id",
+        "order_id"
+      ],
+      "total_rows": 99224,
+      "distinct_key_count": 99224,
+      "null_key_rows": 0,
+      "duplicate_key_rows": 0,
+      "is_valid_pk": true
+    },
+    {
+      "table": "v_ecommerce_olist_product_category_name_translation",
+      "columns": [
+        "product_category_name"
+      ],
+      "total_rows": 71,
+      "distinct_key_count": 71,
+      "null_key_rows": 0,
+      "duplicate_key_rows": 0,
+      "is_valid_pk": true
+    },
+    {
+      "table": "v_ecommerce_olist_olist_geolocation_dataset",
+      "columns": [
+        "geolocation_zip_code_prefix"
+      ],
+      "total_rows": 1000163,
+      "distinct_key_count": 19015,
+      "null_key_rows": 0,
+      "duplicate_key_rows": 981148,
+      "is_valid_pk": false
+    },
+    {
+      "table": "v_hr_analytics_wa_fn_usec__hr_employee_attrition",
+      "columns": [
+        "EmployeeNumber"
+      ],
+      "total_rows": 1470,
+      "distinct_key_count": 1470,
+      "null_key_rows": 0,
+      "duplicate_key_rows": 0,
+      "is_valid_pk": true
+    },
+    {
+      "table": "v_nyc_taxi_taxi_zone_lookup",
+      "columns": [
+        "LocationID"
+      ],
+      "total_rows": 265,
+      "distinct_key_count": 265,
+      "null_key_rows": 0,
+      "duplicate_key_rows": 0,
+      "is_valid_pk": true
+    }
+  ],
+  "foreign_key_checks": [
+    {
+      "child": "v_ecommerce_olist_olist_orders_dataset.customer_id",
+      "parent": "v_ecommerce_olist_olist_customers_dataset.customer_id",
+      "child_non_null_rows": 99441,
+      "child_null_rows": 0,
+      "orphan_rows": 0,
+      "is_valid_fk": true
+    },
+    {
+      "child": "v_ecommerce_olist_olist_order_items_dataset.order_id",
+      "parent": "v_ecommerce_olist_olist_orders_dataset.order_id",
+      "child_non_null_rows": 112650,
+      "child_null_rows": 0,
+      "orphan_rows": 0,
+      "is_valid_fk": true
+    },
+    {
+      "child": "v_ecommerce_olist_olist_order_items_dataset.product_id",
+      "parent": "v_ecommerce_olist_olist_products_dataset.product_id",
+      "child_non_null_rows": 112650,
+      "child_null_rows": 0,
+      "orphan_rows": 0,
+      "is_valid_fk": true
+    },
+    {
+      "child": "v_ecommerce_olist_olist_order_items_dataset.seller_id",
+      "parent": "v_ecommerce_olist_olist_sellers_dataset.seller_id",
+      "child_non_null_rows": 112650,
+      "child_null_rows": 0,
+      "orphan_rows": 0,
+      "is_valid_fk": true
+    },
+    {
+      "child": "v_ecommerce_olist_olist_order_payments_dataset.order_id",
+      "parent": "v_ecommerce_olist_olist_orders_dataset.order_id",
+      "child_non_null_rows": 103886,
+      "child_null_rows": 0,
+      "orphan_rows": 0,
+      "is_valid_fk": true
+    },
+    {
+      "child": "v_ecommerce_olist_olist_order_reviews_dataset.order_id",
+      "parent": "v_ecommerce_olist_olist_orders_dataset.order_id",
+      "child_non_null_rows": 99224,
+      "child_null_rows": 0,
+      "orphan_rows": 0,
+      "is_valid_fk": true
+    },
+    {
+      "child": "v_ecommerce_olist_olist_products_dataset.product_category_name",
+      "parent": "v_ecommerce_olist_product_category_name_translation.product_category_name",
+      "child_non_null_rows": 32341,
+      "child_null_rows": 610,
+      "orphan_rows": 13,
+      "is_valid_fk": false
+    },
+    {
+      "child": "v_ecommerce_olist_olist_customers_dataset.customer_zip_code_prefix",
+      "parent": "v_ecommerce_olist_olist_geolocation_dataset.geolocation_zip_code_prefix",
+      "child_non_null_rows": 99441,
+      "child_null_rows": 0,
+      "orphan_rows": 278,
+      "is_valid_fk": false
+    },
+    {
+      "child": "v_ecommerce_olist_olist_sellers_dataset.seller_zip_code_prefix",
+      "parent": "v_ecommerce_olist_olist_geolocation_dataset.geolocation_zip_code_prefix",
+      "child_non_null_rows": 3095,
+      "child_null_rows": 0,
+      "orphan_rows": 7,
+      "is_valid_fk": false
+    },
+    {
+      "child": "v_nyc_taxi_yellow_tripdata_2025_01.PULocationID",
+      "parent": "v_nyc_taxi_taxi_zone_lookup.LocationID",
+      "child_non_null_rows": 3475226,
+      "child_null_rows": 0,
+      "orphan_rows": 0,
+      "is_valid_fk": true
+    },
+    {
+      "child": "v_nyc_taxi_yellow_tripdata_2025_01.DOLocationID",
+      "parent": "v_nyc_taxi_taxi_zone_lookup.LocationID",
+      "child_non_null_rows": 3475226,
+      "child_null_rows": 0,
+      "orphan_rows": 0,
+      "is_valid_fk": true
+    }
+  ],
+  "domain_checks": {
+    "olist": {
+      "order_status_distribution": {
+        "delivered": 96478,
+        "shipped": 1107,
+        "canceled": 625,
+        "unavailable": 609,
+        "invoiced": 314,
+        "processing": 301,
+        "created": 5,
+        "approved": 2
+      },
+      "orders_delivered_before_purchase": 0,
+      "zero_or_negative_item_price": 0,
+      "zero_or_negative_freight": 0,
+      "zero_payment_value": 9,
+      "payment_types": {
+        "credit_card": 76795,
+        "boleto": 19784,
+        "voucher": 5775,
+        "debit_card": 1529,
+        "not_defined": 3
+      },
+      "review_score_distribution": {
+        "1": 11424,
+        "2": 3151,
+        "3": 8179,
+        "4": 19142,
+        "5": 57328
+      },
+      "products_missing_category": 610,
+      "untranslated_categories": [
+        "pc_gamer",
+        "portateis_cozinha_e_preparadores_de_alimentos"
+      ],
+      "zip_prefix_leading_zero_max_digits": {
+        "customers": [
+          5,
+          5
+        ],
+        "geolocation": [
+          5,
+          5
+        ]
+      },
+      "order_date_range": [
+        "2016-09-04 21:15:19",
+        "2018-10-17 17:30:18"
+      ]
+    },
+    "hr_analytics": {
+      "attrition_distribution": {
+        "false": 1233,
+        "true": 237
+      },
+      "constant_columns": [
+        "EmployeeCount",
+        "Over18",
+        "StandardHours"
+      ],
+      "department_distribution": {
+        "Research & Development": 961,
+        "Sales": 446,
+        "Human Resources": 63
+      }
+    },
+    "paysim": {
+      "step_range": [
+        1,
+        743
+      ],
+      "type_distribution": [
+        {
+          "type": "CASH_OUT",
+          "count": 2237500,
+          "is_fraud": 4116,
+          "is_flagged_fraud": 0
+        },
+        {
+          "type": "PAYMENT",
+          "count": 2151495,
+          "is_fraud": 0,
+          "is_flagged_fraud": 0
+        },
+        {
+          "type": "CASH_IN",
+          "count": 1399284,
+          "is_fraud": 0,
+          "is_flagged_fraud": 0
+        },
+        {
+          "type": "TRANSFER",
+          "count": 532909,
+          "is_fraud": 4097,
+          "is_flagged_fraud": 16
+        },
+        {
+          "type": "DEBIT",
+          "count": 41432,
+          "is_fraud": 0,
+          "is_flagged_fraud": 0
+        }
+      ],
+      "zero_amount_rows": 16,
+      "negative_amount_rows": 0,
+      "orig_balance_mismatch_rows": 5077691,
+      "dest_balance_mismatch_rows": 4188647,
+      "amount_max_decimal_places": 2,
+      "unique_nameOrig": 6353307,
+      "unique_nameDest": 2722362
+    },
+    "nyc_taxi": {
+      "pickup_outside_jan_2025": 22,
+      "dropoff_outside_jan_2025": 1811,
+      "pickup_before_dropoff_violations": 124,
+      "negative_fare_amount": 144118,
+      "negative_total_amount": 63037,
+      "zero_trip_distance": 90893,
+      "negative_trip_distance": 0,
+      "zero_passenger_count": 24656,
+      "payment_type_distribution": {
+        "1": 2444393,
+        "0": 540149,
+        "2": 390429,
+        "4": 76481,
+        "3": 23773,
+        "5": 1
+      },
+      "pickup_date_range": [
+        "2024-12-31 20:47:55",
+        "2025-02-01 00:00:44"
+      ],
+      "dropoff_date_range": [
+        "2024-12-18 07:52:40",
+        "2025-02-01 23:44:11"
+      ]
+    }
+  },
+  "support_schema_comparison": {
+    "common_columns_all_versions": [
+      "body",
+      "language",
+      "priority",
+      "queue",
+      "subject"
+    ],
+    "union_of_all_columns": [
+      "answer",
+      "body",
+      "business_type",
+      "language",
+      "priority",
+      "queue",
+      "subject",
+      "tag_1",
+      "tag_2",
+      "tag_3",
+      "tag_4",
+      "tag_5",
+      "tag_6",
+      "tag_7",
+      "tag_8",
+      "tag_9",
+      "type",
+      "version"
+    ],
+    "per_file_columns": {
+      "aa_dataset-tickets-multi-lang-5-2-50-version.csv": {
+        "version_label": "v5_5_2_50",
+        "columns": [
+          "subject",
+          "body",
+          "answer",
+          "type",
+          "queue",
+          "priority",
+          "language",
+          "version",
+          "tag_1",
+          "tag_2",
+          "tag_3",
+          "tag_4",
+          "tag_5",
+          "tag_6",
+          "tag_7",
+          "tag_8"
+        ],
+        "unique_to_this_or_subset": [
+          "answer",
+          "tag_1",
+          "tag_2",
+          "tag_3",
+          "tag_4",
+          "tag_5",
+          "tag_6",
+          "tag_7",
+          "tag_8",
+          "type",
+          "version"
+        ]
+      },
+      "dataset-tickets-german_normalized.csv": {
+        "version_label": "german_norm",
+        "columns": [
+          "subject",
+          "body",
+          "queue",
+          "priority",
+          "language"
+        ],
+        "unique_to_this_or_subset": []
+      },
+      "dataset-tickets-german_normalized_50_5_2.csv": {
+        "version_label": "german_norm_50_5_2",
+        "columns": [
+          "subject",
+          "body",
+          "queue",
+          "priority",
+          "language"
+        ],
+        "unique_to_this_or_subset": []
+      },
+      "dataset-tickets-multi-lang-4-20k.csv": {
+        "version_label": "v4_20k",
+        "columns": [
+          "subject",
+          "body",
+          "answer",
+          "type",
+          "queue",
+          "priority",
+          "language",
+          "tag_1",
+          "tag_2",
+          "tag_3",
+          "tag_4",
+          "tag_5",
+          "tag_6",
+          "tag_7",
+          "tag_8"
+        ],
+        "unique_to_this_or_subset": [
+          "answer",
+          "tag_1",
+          "tag_2",
+          "tag_3",
+          "tag_4",
+          "tag_5",
+          "tag_6",
+          "tag_7",
+          "tag_8",
+          "type"
+        ]
+      },
+      "dataset-tickets-multi-lang3-4k.csv": {
+        "version_label": "v3_4k",
+        "columns": [
+          "subject",
+          "body",
+          "answer",
+          "type",
+          "queue",
+          "priority",
+          "language",
+          "business_type",
+          "tag_1",
+          "tag_2",
+          "tag_3",
+          "tag_4",
+          "tag_5",
+          "tag_6",
+          "tag_7",
+          "tag_8",
+          "tag_9"
+        ],
+        "unique_to_this_or_subset": [
+          "answer",
+          "business_type",
+          "tag_1",
+          "tag_2",
+          "tag_3",
+          "tag_4",
+          "tag_5",
+          "tag_6",
+          "tag_7",
+          "tag_8",
+          "tag_9",
+          "type"
+        ]
+      }
+    },
+    "language_distributions": {
+      "aa_dataset-tickets-multi-lang-5-2-50-version.csv": {
+        "en": 16338,
+        "de": 12249
+      },
+      "dataset-tickets-german_normalized.csv": {
+        "de": 2125
+      },
+      "dataset-tickets-german_normalized_50_5_2.csv": {
+        "de": 13178
+      },
+      "dataset-tickets-multi-lang-4-20k.csv": {
+        "en": 11923,
+        "de": 8077
+      },
+      "dataset-tickets-multi-lang3-4k.csv": {
+        "en": 1391,
+        "de": 848,
+        "es": 812,
+        "fr": 476,
+        "pt": 473
+      }
+    },
+    "priority_distributions": {
+      "aa_dataset-tickets-multi-lang-5-2-50-version.csv": {
+        "medium": 11515,
+        "high": 11178,
+        "low": 5894
+      },
+      "dataset-tickets-german_normalized.csv": {
+        "medium": 883,
+        "low": 667,
+        "high": 575
+      },
+      "dataset-tickets-german_normalized_50_5_2.csv": {
+        "medium": 3719,
+        "high": 2946,
+        "low": 2816,
+        "critical": 1914,
+        "very_low": 1783
+      },
+      "dataset-tickets-multi-lang-4-20k.csv": {
+        "medium": 8144,
+        "high": 7801,
+        "low": 4055
+      },
+      "dataset-tickets-multi-lang3-4k.csv": {
+        "high": 1649,
+        "medium": 1603,
+        "low": 748
+      }
+    }
+  }
+}

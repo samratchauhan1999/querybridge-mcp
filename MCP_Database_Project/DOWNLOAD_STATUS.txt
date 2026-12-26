@@ -1,0 +1,7 @@
+STATUS: ALL 6 DATASETS DOWNLOADED AND VERIFIED LOCALLY
+
+- 3 direct public files downloaded via download_datasets.py
+- 4 Kaggle public datasets downloaded via Kaggle's public download API endpoint and extracted into datasets/
+- Total: 19 files across 6 folders (906.19 MiB / 950,206,876 bytes)
+
+See DOWNLOAD_REPORT.txt for per-dataset details.

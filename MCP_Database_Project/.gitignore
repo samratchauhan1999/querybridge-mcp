@@ -1,0 +1,15 @@
+# Raw datasets are not source-controlled
+datasets/**/*
+!datasets/**/
+!datasets/**/.gitkeep
+
+# Credentials and local secrets
+kaggle.json
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/

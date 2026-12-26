@@ -1,0 +1,43 @@
+{
+  "manifest_version": "0.3",
+  "name": "querybridge-client",
+  "display_name": "QueryBridge",
+  "version": "0.2.0",
+  "description": "Connect Claude Desktop to QueryBridge with zero PostgreSQL credentials; auto-starts local querybridge-http on demand and stops it on exit.",
+  "author": {
+    "name": "QueryBridge Team"
+  },
+  "server": {
+    "type": "python",
+    "entry_point": "src/querybridge_client/relay.py",
+    "mcp_config": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "${__dirname}",
+        "run",
+        "querybridge-client"
+      ],
+      "env": {
+        "QUERYBRIDGE_ENDPOINT_URL": "${user_config.endpoint_url}",
+        "QUERYBRIDGE_ACCESS_TOKEN": "${user_config.access_token}"
+      }
+    }
+  },
+  "user_config": {
+    "endpoint_url": {
+      "type": "string",
+      "title": "QueryBridge Endpoint URL",
+      "description": "HTTPS endpoint URL provided by your QueryBridge host (e.g. https://xxxx.trycloudflare.com/mcp).",
+      "default": "http://127.0.0.1:8765/mcp",
+      "required": true
+    },
+    "access_token": {
+      "type": "string",
+      "title": "Access Token",
+      "description": "Your personal revocable QueryBridge access token (stored in OS keychain; NOT a database password).",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}

@@ -1,0 +1,39 @@
+# Secrets and local environment files (NEVER commit)
+.env
+.env.*
+!.env.example
+kaggle.json
+
+# Raw downloaded datasets (906 MB — fetch via MCP_Database_Project/download_datasets.py)
+MCP_Database_Project/datasets/**/*
+!MCP_Database_Project/datasets/**/
+!MCP_Database_Project/datasets/**/.gitkeep
+
+# Local runtime data & conversation history
+querybridge-app/data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite*
+
+# Build & extension artifacts (distribute .mcpb via GitHub Releases)
+querybridge/dist/
+querybridge-client/dist/
+*.mcpb
+dist/
+build/
+*.egg-info/
+
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Logs & OS files
+*.log
+logs/
+.DS_Store

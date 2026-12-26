@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "querybridge"
+version = "0.1.0"
+description = "Model-independent, read-only MCP server for controlled PostgreSQL analytics."
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=1.25.0,<2.0.0",
+    "psycopg[binary,pool]>=3.2.0",
+    "sqlglot>=25.0.0",
+    "pydantic>=2.7.0",
+    "PyYAML>=6.0.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.23.0",
+]
+
+[project.scripts]
+querybridge = "querybridge.server:main"
+querybridge-http = "querybridge.http_server:main"
+querybridge-token = "querybridge.auth:cli"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = [
+    "integration: requires live local PostgreSQL querybridge_dev",
+]
